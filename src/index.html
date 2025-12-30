@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <title>Landing Page</title>
+  </head>
+  <body class="min-h-screen flex flex-col font-poppins text-gray-800">
+    <!-- NavBar Section -->
+    <nav
+      class="bg-white flex items-center justify-around p-2 sticky top-0 z-10"
+    >
+      <div class="flex items-center gap-2">
+        <img src="assets/Logo.png" alt="Logo" />
+      </div>
+      <div class="space-x-4 font-bold mx-100 hidden md:flex">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="flex space-x-4">
+        <img src="assets/Shopping.png" alt="Shopping" />
+      </div>
+      <div class="flex items-center gap-4">
+        <a class="font-Saira text-gray-800 underline">Login</a>
+        <button
+          class="bg-linear-to-r from-[#5B2ED4] via-[#3A2CBF] to-[#1E3A8A] text-white px-5 py-2 rounded-lg"
+        >
+          Signup
+        </button>
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <section
+      class="text-white"
+      style="
+        background: radial-gradient(
+            circle at 75% 40%,
+            #ffffff66 0%,
+            transparent 45%
+          ),
+          linear-gradient(120deg, #5c2bd9, #4b2fcb, #3437b8, #2a3fa8);
+      "
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-2 gap-16 items-center"
+      >
+        <div class="space-y-6">
+          <p class="uppercase tracking-widest text-sm text-white/70">
+            Successful coaches are visionaries
+          </p>
+
+          <h1
+            class="text-4xl md:text-5xl xl:text-6xl font-extrabold leading-tight"
+          >
+            Good <span class="text-cyan-300">coaching</span> is<br />
+            good teaching &<br />
+            nothing else.
+          </h1>
+
+          <div class="flex gap-6">
+            <button class="border px-6 py-3 rounded-lg">View Courses</button>
+            <a class="font-medium">Get Free Consultation</a>
+          </div>
+
+          <div class="flex max-w-md bg-white rounded-lg overflow-hidden">
+            <input
+              class="flex-1 px-4 py-3 text-gray-700 outline-none"
+              placeholder="What do you want to learn today?"
+            />
+            <button class="bg-indigo-600 px-6 text-white">Search</button>
+          </div>
+        </div>
+        <div class="relative flex justify-center">
+          <img
+            class="relative z-10 max-h-130"
+            src="assets/Hero.png"
+            alt="Hero Image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANDS-->
+    <div
+      class="flex items-center justify-around border-t border-white/20 py-6 width-full"
+      style="
+        background: radial-gradient(
+            circle at 75% 40%,
+            #ffffff66 0%,
+            transparent 45%
+          ),
+          linear-gradient(120deg, #5c2bd9, #4b2fcb, #3437b8, #2a3fa8);
+      "
+    >
+      <img src="assets/spotify.png" class="h-6" />
+      <img src="assets/amazon.png" class="h-6" />
+      <img src="assets/spotify.png" class="h-6" />
+      <img src="assets/cisco.png" class="h-6" />
+      <img src="assets/logitech.png" class="h-6" />
+      <img src="assets/amazon.png" class="h-6" />
+    </div>
+
+    <!-- Featured Courses -->
+
+    <section class="bg-linear-to-b from-blue-50 to-white py-20">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-2">
+          Featured <span class="text-[#4883FF]">Course</span>
+        </h2>
+        <p class="text-gray-500 mb-12">
+          The featured courses are invented out teaching part
+        </p>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Card -->
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="assets/Course 1.png" class="rounded-lg mb-4" />
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="assets/course 2.png" class="rounded-lg mb-4" />
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="assets/course 3.png" class="rounded-lg mb-4" />
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="assets/course 4.png" class="rounded-lg mb-4" />
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="assets/course 5.png" class="rounded-lg mb-4" />
+          </div>
+          <div class="bg-white rounded-xl shadow p-4">
+            <img src="assets/course 6.png" class="rounded-lg mb-4" />
+          </div>
+        </div>
+
+        <button class="mt-10 px-8 py-3 rounded-lg text-white bg-indigo-600">
+          Explore Courses
+        </button>
+      </div>
+    </section>
+
+    <!-- Why learn -->
+    <section
+      class="bg-linear-to-r from-[#739FE8] to-[#4F18CA] text-white py-20"
+    >
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-12">Why learn with our courses?</h2>
+
+        <div class="grid md:grid-cols-3 gap-10">
+          <div>
+            <img src="assets/Learn.png" alt="Learn Icon" class="mx-auto mb-4" />
+            <h3 class="font-semibold">01. Learn</h3>
+            <p class="text-sm text-white/80">
+              Learn continually. There is always<br />
+              "one more thing" to learn.
+            </p>
+          </div>
+          <div>
+            <img
+              src="assets/Graduate.png"
+              alt="Graduate Icon"
+              class="mx-auto mb-4"
+            />
+            <h3 class="font-semibold">02. Graduate</h3>
+            <p class="text-sm text-white/80">
+              Be bold, be courageous,<br />
+              be your best.
+            </p>
+          </div>
+          <div>
+            <img src="assets/Work.png" alt="Work Icon" class="mx-auto mb-4" />
+            <h3 class="font-semibold">03. Work</h3>
+            <p class="text-sm text-white/80">
+              Great companies are built in<br />
+              the office, with hard work put<br />
+              in by team.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full py-20 bg-linear-to-b from-[#F8FBFF] to-[#EAF4FF]">
+      <div class="max-w-7xl mx-auto px-6 font-bold">
+        <!-- Heading -->
+        <div class="text-center mb-14 font-righteous">
+          <h2 class="text-3xl font-semibold text-[#323232]">
+            Top <span class="text-[#0E38CD]">Categories</span>
+          </h2>
+          <p class="mt-3 text-sm text-[#6B7280]">
+            100+ unique online course list designs
+          </p>
+        </div>
+
+        <!-- Cards -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8"
+        >
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm px-6 py-10 text-center hover:shadow-md transition"
+          >
+            <div
+              class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-[#E83E5C]"
+            >
+              <img src="assets/Digital Marketing.png" alt="Digital Marketing" />
+            </div>
+            <h3 class="mt-6 font-semibold text-[#1E3A8A] text-sm">
+              Digital Marketing
+            </h3>
+            <p class="mt-2 text-xs text-[#64748B]">25 Courses</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm px-6 py-10 text-center hover:shadow-md transition"
+          >
+            <div
+              class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-[#5DBB8B]"
+            >
+              <img src="assets/Web Development.png" alt="Web Development" />
+            </div>
+            <h3 class="mt-6 font-semibold text-[#1E3A8A] text-sm">
+              Web Development
+            </h3>
+            <p class="mt-2 text-xs text-[#64748B]">16 Courses</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm px-6 py-10 text-center hover:shadow-md transition"
+          >
+            <div
+              class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-[#7C5CE4]"
+            >
+              <img src="assets/Art and Humanities.png" alt="Art & Humanities" />
+            </div>
+            <h3 class="mt-6 font-semibold text-[#1E3A8A] text-sm">
+              Art & Humanities
+            </h3>
+            <p class="mt-2 text-xs text-[#64748B]">76 Courses</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm px-6 py-10 text-center hover:shadow-md transition"
+          >
+            <div
+              class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-[#FDBA3B]"
+            >
+              <img
+                src="assets/Personal Development.png"
+                alt="Personal Development"
+              />
+            </div>
+            <h3 class="mt-6 font-semibold text-[#1E3A8A] text-sm">
+              Personal Development
+            </h3>
+            <p class="mt-2 text-xs text-[#64748B]">22 Courses</p>
+          </div>
+
+          <!-- Card 5 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm px-6 py-10 text-center hover:shadow-md transition"
+          >
+            <div
+              class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-[#2FB49A]"
+            >
+              <img src="assets/IT and Software.png" alt="IT and Software" />
+            </div>
+            <h3 class="mt-6 font-semibold text-[#1E3A8A] text-sm">
+              IT and Software
+            </h3>
+            <p class="mt-2 text-xs text-[#64748B]">110 Courses</p>
+          </div>
+
+          <!-- Card 6 -->
+          <div
+            class="bg-white rounded-2xl shadow-sm px-6 py-10 text-center hover:shadow-md transition"
+          >
+            <div
+              class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-[#2ECC71]"
+            >
+              <img src="assets/Graphics Design.png" alt="Graphic Design" />
+            </div>
+            <h3 class="mt-6 font-semibold text-[#1E3A8A] text-sm">
+              Graphic Design
+            </h3>
+            <p class="mt-2 text-xs text-[#64748B]">85 Courses</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBSCRIBE SECTION -->
+    <section class="relative py-24">
+      <div class="max-w-5xl mx-auto px-6">
+        <div
+          class="relative rounded-2xl bg-linear-to-r from-[#8B9CFD] to-[#E749F5] px-10 py-12 text-center text-white overflow-hidden"
+        >
+          <!-- Floating Avatars -->
+          <img
+            class="absolute top-6 left-10 w-8 h-8 rounded-full border-2 border-white"
+            src="https://randomuser.me/api/portraits/men/32.jpg"
+          />
+          <img
+            class="absolute top-10 right-14 w-9 h-9 rounded-full border-2 border-white"
+            src="https://randomuser.me/api/portraits/women/44.jpg"
+          />
+          <img
+            class="absolute bottom-8 left-24 w-7 h-7 rounded-full border-2 border-white"
+            src="https://randomuser.me/api/portraits/women/65.jpg"
+          />
+          <img
+            class="absolute bottom-10 right-24 w-8 h-8 rounded-full border-2 border-white"
+            src="https://randomuser.me/api/portraits/men/76.jpg"
+          />
+
+          <h2 class="text-2xl md:text-3xl font-semibold leading-snug">
+            Subscribe For Get Update<br />Every New Courses
+          </h2>
+
+          <p class="mt-3 text-sm text-white/80">
+            20k+ students daily learn with Edu. Subscribe for new courses.
+          </p>
+
+          <!-- Email Input -->
+          <div class="mt-8 flex flex-col sm:flex-row justify-center gap-3">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="px-5 py-3 rounded-lg text-sm text-white w-full sm:w-72 outline-none bg-placeholder-white/30 placeholder:text-sm border border-white/50"
+            />
+            <button
+              class="bg-[#2563EB] hover:bg-blue-700 transition px-6 py-3 rounded-lg text-sm font-medium"
+            >
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section class="py-20 bg-linear-to-b from-[#F8FBFF] to-[#EEF4FF]">
+      <div class="max-w-6xl mx-auto px-6">
+        <div
+          class="relative max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-xl"
+        >
+          <img
+            src="assets/Video.png"
+            alt="Video"
+            class="w-full h-90 object-cover"
+          />
+
+          <!-- Play Button -->
+          <div class="absolute inset-0 flex items-center justify-center">
+            <div
+              class="w-16 h-16 bg-white/80 rounded-full flex items-center justify-center"
+            >
+              <div
+                class="w-12 h-12 bg-linear-to-r from-[#8B9CFD] to-[#E749F5] rounded-full flex items-center justify-center"
+              >
+                <svg
+                  class="ml-1"
+                  width="18"
+                  height="18"
+                  fill="white"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-24 bg-linear-to-b from-[#EEF4FF] to-[#FFFFFF]">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h1 class="text-lg font-semibold text-[#2563EB]">Testimonials</h1>
+        <p class="text-sm text-gray-600 mt-2">What our students say about us</p>
+
+        <!-- Cards -->
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card -->
+          <div
+            class="bg-white rounded-xl shadow-md px-6 py-8 text-left relative"
+          >
+            <img
+              class="absolute -top-6 left-6 w-12 h-12 rounded-full border-4 border-white"
+              src="assets/Testimonial.png"
+            />
+            <p class="text-sm text-gray-600 mt-6">
+              Such an amazing trainer and easily understand the entire syllabus,
+              and the guidance will be super and good to the way of exploring.
+            </p>
+            <div class="mt-4 flex gap-1 text-yellow-400">★ ★ ★ ★ ★</div>
+          </div>
+
+          <div
+            class="bg-white rounded-xl shadow-md px-6 py-8 text-left relative"
+          >
+            <img
+              class="absolute -top-6 left-6 w-12 h-12 rounded-full border-4 border-white"
+              src="assets/Testimonial.png"
+            />
+            <p class="text-sm text-gray-600 mt-6">
+              Such an amazing trainer and easily understand the entire syllabus,
+              and the guidance will be super and good to the way of exploring.
+            </p>
+            <div class="mt-4 flex gap-1 text-yellow-400">★ ★ ★ ★ ★</div>
+          </div>
+
+          <div
+            class="bg-white rounded-xl shadow-md px-6 py-8 text-left relative"
+          >
+            <img
+              class="absolute -top-6 left-6 w-12 h-12 rounded-full border-4 border-white"
+              src="assets/Testimonial.png"
+            />
+            <p class="text-sm text-gray-600 mt-6">
+              Such an amazing trainer and easily understand the entire syllabus,
+              and the guidance will be super and good to the way of exploring.
+            </p>
+            <div class="mt-4 flex gap-1 text-yellow-400">★ ★ ★ ★ ★</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer
+      class="bg-linear-to-r from-[#9B3FD9] via-[#6F63D9] to-[#4F7DE3] text-white"
+    >
+      <div class="max-w-7xl mx-auto px-8 py-16 text-black">
+        <!-- Top Grid -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-12 text-black"
+        >
+          <!-- Connect -->
+          <div class="text-black">
+            <h3 class="font-semibold text-lg mb-5">Connect</h3>
+
+            <div class="flex items-center gap-3 mb-4 text-black">
+              <div
+                class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center"
+              ></div>
+              <img src="assets/Logo.png" alt="Logo" class="bg-opacity-100" />
+            </div>
+
+            <p class="text-sm font-semibold text-black leading-relaxed">
+              Sri Jagannath Nivas, 8-1-164/345/A/1,<br />
+              Pragati Colony, Mailardevpally,<br />
+              Nawab Saheb Kunta, Hyd, 500005
+            </p>
+          </div>
+
+          <!-- Classes -->
+          <div>
+            <h3 class="font-semibold text-lg mb-5">Classes</h3>
+            <ul class="space-y-3 text-sm font-semibold text-black">
+              <li>Classroom courses</li>
+              <li>Virtual classroom courses</li>
+              <li>E-learning courses</li>
+              <li>Video Courses</li>
+              <li>Offline Courses</li>
+            </ul>
+          </div>
+
+          <!-- Community -->
+          <div>
+            <h3 class="font-semibold text-lg mb-5">Community</h3>
+            <ul class="space-y-3 text-sm font-semibold text-black">
+              <li>Learners</li>
+              <li>Partners</li>
+              <li>Developers</li>
+              <li>Transactions</li>
+              <li>Blog</li>
+            </ul>
+          </div>
+
+          <!-- Quick links -->
+          <div>
+            <h3 class="font-semibold text-lg mb-5">Quick links</h3>
+            <ul class="space-y-3 text-sm font-semibold text-black">
+              <li>Home</li>
+              <li>Professional Education</li>
+              <li>Courses</li>
+              <li>Admissions</li>
+              <li>Testimonial</li>
+              <li>Programs</li>
+            </ul>
+          </div>
+
+          <!-- More -->
+          <div>
+            <h3 class="font-semibold text-lg mb-5">More</h3>
+            <ul class="space-y-3 text-sm font-semibold text-black">
+              <li>Press</li>
+              <li>Investors</li>
+              <li>Terms</li>
+              <li>Privacy</li>
+              <li>Help</li>
+              <li>Contact</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="bg-black/10 py-6">
+        <div
+          class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center justify-between align-items gap-6"
+        >
+          <!-- Social Icons -->
+          <div class="flex gap-4">
+            <a
+              class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#9B3FD9]"
+            >
+              <img src="assets/Instagram.png" alt="Instagram" />
+            </a>
+            <a
+              class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#25D366]"
+            >
+              <img src="assets/WhatsApp.png" alt="WhatsApp" />
+            </a>
+            <a
+              class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#1DA1F2]"
+            >
+              <img src="assets/Twitter.png" alt="Twitter" />
+            </a>
+            <a
+              class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#0077B5]"
+            >
+              <img src="assets/LinkedIn.png" alt="LinkedIn" />
+            </a>
+            <a
+              class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#FF0000]"
+            >
+              <img src="assets/YouTube.png" alt="YouTube" />
+            </a>
+          </div>
+
+          <!-- Copyright -->
+          <p class="text-sm text-white/80 text-center">
+            Copyright © 2023 askmedentity. All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
